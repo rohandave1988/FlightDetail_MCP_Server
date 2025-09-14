@@ -59,6 +59,10 @@ Add to `~/Library/Application Support/Claude/claude_desktop_config.json`:
   }
 }
 ```
+Flow Diagram:
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/2cc3d5d2-bb60-40d2-b5b7-65fc9ba380cb" />
+
 
 ## Usage
 
@@ -89,4 +93,6 @@ Ask Claude Desktop:
 **Add Client**: Edit `client-tokens.json`, restart server  
 **Revoke Access**: Set `active: false` or remove client entry  
 **Update API Keys**: Edit `apiKeys` section in client config
+
+
 
